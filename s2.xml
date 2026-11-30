@@ -10,9 +10,9 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:summary>苏鹤爱成都出品《成都城市发展观察》第二季：16岁成都土著苏鹤与在规划院工作的小满对谈，从数据和亲历出发，聊成都的经济、交通、产业与城市竞争。前30集已上线，2026年12月1日起每日更新第31–60集，其中8集为紧跟时事的专题复盘。</itunes:summary>
     <itunes:type>episodic</itunes:type>
-    <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/23/43/9b2343d6-b4bf-d1b4-eec5-90253a703a9e/mza_3497918408611244385.jpg/3000x3000bb.jpg"/>
+    <itunes:image href="https://cloudd67.github.io/chengdu-podcast/cover-s2-new.jpg"/>
     <image>
-      <url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/23/43/9b2343d6-b4bf-d1b4-eec5-90253a703a9e/mza_3497918408611244385.jpg/3000x3000bb.jpg</url>
+      <url>https://cloudd67.github.io/chengdu-podcast/cover-s2-new.jpg</url>
       <title>成都城市发展观察 第二季</title>
       <link>https://cloudd67.github.io/chengdu-podcast/index-s2.html</link>
     </image>
