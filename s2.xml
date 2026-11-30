@@ -3,12 +3,12 @@
   <channel>
     <title>成都城市发展观察 第二季</title>
     <link>https://cloudd67.github.io/chengdu-podcast/index-s2.html</link>
-    <description>以经济学、城市学与统计学视角，系统解读成都60个发展主题（第二季）。双主持人讨论式播客，每集包含数据分析、深度解读和趋势研判。作者：苏鹤爱成都。</description>
+    <description>苏鹤爱成都出品《成都城市发展观察》第二季：16岁成都土著苏鹤与在规划院工作的小满对谈，从数据和亲历出发，聊成都的经济、交通、产业与城市竞争。前30集已上线，2026年12月1日起每日更新第31–60集，其中8集为紧跟时事的专题复盘。</description>
     <language>zh-cn</language>
     <itunes:author>苏鹤爱成都</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture"><itunes:category text="Personal Journals"/></itunes:category>
-    <itunes:summary>以经济学、城市学与统计学视角，系统解读成都60个发展主题（第二季）。双主持人讨论式播客，每集包含数据分析、深度解读和趋势研判，带你看见成都高质量发展的底层逻辑。出品：苏鹤爱成都。</itunes:summary>
+    <itunes:summary>苏鹤爱成都出品《成都城市发展观察》第二季：16岁成都土著苏鹤与在规划院工作的小满对谈，从数据和亲历出发，聊成都的经济、交通、产业与城市竞争。前30集已上线，2026年12月1日起每日更新第31–60集，其中8集为紧跟时事的专题复盘。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/23/43/9b2343d6-b4bf-d1b4-eec5-90253a703a9e/mza_3497918408611244385.jpg/3000x3000bb.jpg"/>
     <image>
@@ -36,7 +36,10 @@
     </item>
     <item>
       <title>第二集｜轮得到你替成都道歉吗</title>
-      <description>一句“对不起，我们只是第六城”的评论激怒了苏鹤，两人聊替城市道歉的心态和城市排名之争。</description>
+      <description>一条播放十一万的视频下面，有人留言：“对不起，我们确实不是中国第五城，是第六城。”苏鹤气愤的不是排名，而是那个“我们”——谁能替两千多万人道歉？
+本集讨论三个问题：批评一座城市和替一座城市认输，区别在哪里；本地人“骂完还留着”是一种什么心态；普通人该怎样为自己的城市表达负责。
+出品：苏鹤爱成都｜《成都城市发展观察》第二季
+关键词：城市排名｜公共表达｜城市认同</description>
       <itunes:duration>4:58</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 13:05:42 +0800</pubDate>
       <enclosure url="https://muse.ai/podcasts/media/1386686607870644/934e0e9e-11ae-4b13-a74f-f0ade38a3251/ep-82ec3f61-d751-4cdb-9777-603bc804e37e.mp3" length="2407614" type="audio/mpeg"/>
