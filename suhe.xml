@@ -9,9 +9,9 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:type>episodic</itunes:type>
-    <itunes:image href="https://cloudd67.github.io/chengdu-podcast/cover.jpg"/>
+    <itunes:image href="https://cloudd67.github.io/chengdu-podcast/cover-s2-new.jpg"/>
     <image>
-      <url>https://cloudd67.github.io/chengdu-podcast/cover.jpg</url>
+      <url>https://cloudd67.github.io/chengdu-podcast/cover-s2-new.jpg</url>
       <title>苏鹤爱成都</title>
       <link>https://cloudd67.github.io/chengdu-podcast/suhe.xml</link>
     </image>
