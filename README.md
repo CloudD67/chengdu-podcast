@@ -21,3 +21,9 @@ https://raw.githubusercontent.com/CloudD67/chengdu-podcast/main/E001.mp3
 
 - 音频仅供个人收听，版权归原作者所有，未经许可请勿二次分发 / 商用
 - 本仓库仅用于存储与分发音频，不包含文稿
+
+## 苏鹤爱成都《成都城市发展观察》（30 集逐字稿系列）
+
+- RSS 订阅源（GitHub Pages）：https://cloudd67.github.io/chengdu-podcast/suhe.xml
+- RSS 源文件：`suhe.xml`（30 集，音频托管于 Muse 播客源）
+- 苹果播客 / 小宇宙等平台均通过上述 RSS 地址抓取更新
